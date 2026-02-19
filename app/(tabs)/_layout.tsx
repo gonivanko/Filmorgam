@@ -1,6 +1,6 @@
 import React from 'react'
 import {Tabs} from "expo-router";
-import {Text, ImageBackground, Image, View} from "react-native";
+import {Image, ImageBackground, Text, View} from "react-native";
 import {images} from "@/constants/images";
 import {icons} from "@/constants/icons";
 
@@ -48,12 +48,12 @@ const _Layout = () => {
                     backgroundColor: "#0f0D23",
                     borderRadius: 50,
                     marginHorizontal: 20,
-                    marginBottom: 36,
-                    height: 64,
+                    marginBottom: 30,
+                    height: 60,
                     position: "absolute",
                     overflow: "hidden",
-                    borderWidth: 0,
-                    // borderColor: "#0f0D23",
+                    borderWidth: 1,
+                    borderColor: "#0f0D23",
                     paddingTop: 0,
                     paddingBottom: 0,
                 },
